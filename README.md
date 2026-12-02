@@ -3,7 +3,8 @@
 I'm Software engineer from Brazil.
 
 ### Bio
-- 🔭 Senior Blockchain Developer at Protofire.io
+- 🔭 Senior Blockchain Developer
+- 🦎 Co-founder at Calango Arcano Games
 - 📚 Degree in General Programming, ITD Canada, 2018.
 <!--
 **AlexRamos93/AlexRamos93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
