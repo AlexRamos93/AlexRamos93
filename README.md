@@ -3,9 +3,10 @@
 I'm Software engineer from Brazil.
 
 ### Bio
-- 🔭 Senior Blockchain Developer
+- 🔭 Senior Blockchain Engineer
 - 🦎 Co-founder at Calango Arcano Games
-- 📚 Degree in General Programming, ITD Canada, 2018.
+- 📚 General Programming, ITD Canada, 2019.
+- 📚 Financial Management, PUCRS, 2026.
 <!--
 **AlexRamos93/AlexRamos93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
